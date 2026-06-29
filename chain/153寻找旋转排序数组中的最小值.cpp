@@ -1,0 +1,21 @@
+#include <vector>
+using namespace std;
+class Solution {
+public:
+    int findMin(vector<int>& nums) {
+        int n=nums.size();
+        int l=0;
+        int r=n-1;
+        while(l<r){
+            int mid=((l+r)/2);
+            if(nums[mid]<nums[n-1]){
+                r=mid;
+            }
+            else if(nums[mid]>nums[n-1]){
+                l=mid+1;
+            }
+            else return nums[r];
+        }
+        return nums[r];
+    }
+};

@@ -1,0 +1,20 @@
+#include <vector>
+using namespace std;
+class Solution {
+public:
+    int xorAfterQueries(vector<int>& nums, vector<vector<int>>& queries) {
+        int MOD=1000000007;
+        for(auto query:queries){
+            int idx=query[0];
+            while(idx<=query[1]){
+                nums[idx]=(1LL*nums[idx]*query[3])%MOD;
+                idx+=query[2];
+            }
+        }
+        int ans=0;
+        for(int num:nums){
+            ans^=num;
+        }
+        return ans;
+    }
+};
