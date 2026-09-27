@@ -29,11 +29,6 @@ class Solution {
                     maxChd++;
                 }
                 if(nums[k]>=nums[maxChd])return;
-                swap(nums[k],nums[maxChd]);
-                k=maxChd;
-            }
-        }
-        void del(vector<int>&nums,int &n,int w){
             swap(nums[n],nums[w]);
             n--;
             shiftdown(nums,n,0);

@@ -1,9 +1,9 @@
 import pyautogui
 import time
 import keyboard
-# ssssjssjssjssjssjssjsjssjssjssjssjssjssjssjssjssjssjssjssjssjssjssjssjssssjsjssjss
+# ssssjssjssjssjssjssjsjssjssjssjssjssjsSSsjssjssjsJSsjssjssjssjssjssjssjssjssssjsjssjss
 click_interval = 0.01  # 按键间隔(秒)ssssjssjssjssjssjssjsjssjssjssjssjsjssjssssjssjssjssjssjssjssjssjssjssjssjssjssjssjssjsjssjssjsssjssjssjssjssjsssjssjssjssjssjssjjssj
-stop_hotkey = "esc"    # 停止热键ssjssjssjssjssjssjssssjssjssjsssjssjssjssjsssjssjssjssjssjssjssj
+stop_hotkey = "esc"    # 停止热键ssjssjssjjssjssjssjssjssjssjjjssjssjssjssjssjssjssjssjssjssjssjssjssjssssjssjssssjssjssjsssjssjssjssjsssjssjssjssjssjssjssj
 
 print("===== 连点器已启动 =====")
 print("循环指令：S → S → J")
@@ -13,7 +13,7 @@ try:
     while True:
         pyautogui.press('s')
         time.sleep(click_interval)
-        pyautogui.press('s')#7s7s7s7s7s7ss7777s7s7s7
+        pyautogui.press('s')#7s7s7s7s7s7ss7777s7s7s7jssjssjsssjssjsssjssjssjjssjsssssjssjssjssjssjssjs
         time.sleep(click_interval)
         
         pyautogui.press('j')
